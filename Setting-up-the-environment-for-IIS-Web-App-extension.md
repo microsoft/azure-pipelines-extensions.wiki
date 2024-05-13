@@ -1,0 +1,1 @@
+This page explains how to set up the test environment for IIS Web App extension.
