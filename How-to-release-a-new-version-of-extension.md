@@ -9,6 +9,17 @@ The pipeline is designed to trigger automatically when a new tag is added to the
 The tag should follow a specific format that includes the extension name and version number.
 
 ### Tagging Format
+There is a separate workflow for each extension with a dedicated trigger.
+
+[Pipeline for IIS Web App extension](https://github.com/microsoft/azure-pipelines-extensions/actions/workflows/release-iiswebapp.yml) has the next trigger:
+
+```yaml
+on:
+  push:
+    tags:
+      - 'iiswebapp-*'
+```
+
 To trigger the pipeline, the tag should be formatted as follows: `<extension-name>-<version>`
 
 For example, for the IIS Web App extension version 1.7.0, the tag would be: `iiswebapp-1.7.0`
