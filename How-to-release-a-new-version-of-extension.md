@@ -1,14 +1,14 @@
 This guide provides detailed instructions on how to trigger the automated build and release pipeline for updating and deploying Azure DevOps extensions through GitHub tags. The process involves creating a new release with a specific tag that includes the extension name and version.
 
-### Prerequisites
+## Prerequisites
 Write access to the repository is required! Make sure that you have permissions to create a new release.
 
-### Overview of the Process
+## Overview of the Process
 The pipeline is designed to trigger automatically when a new tag is added to the repository.
 
 The tag should follow a specific format that includes the extension name and version number.
 
-### Tagging Format
+## Tagging Format
 There is a separate workflow for each extension with a dedicated trigger.
 
 [Pipeline for IIS Web App extension](https://github.com/microsoft/azure-pipelines-extensions/actions/workflows/release-iiswebapp.yml) has the next trigger:
