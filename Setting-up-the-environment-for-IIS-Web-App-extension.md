@@ -33,7 +33,7 @@ pool:
   name: Self-Hosted
 
 steps:
-- task: ms-vscs-rm.iiswebapp.iiswebappmgmt-task.IISWebAppMgmt@3
+- task: IISWebAppMgmt@3
   displayName: 'Manage IISWebsite'
   inputs:
     machinesList: 10.1.0.6
