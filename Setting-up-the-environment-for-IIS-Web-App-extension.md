@@ -51,5 +51,3 @@ steps:
     AppPoolName: DefaultAppPool
     DeployInParallel: false
 ```
-
-# Manual infrastructure
