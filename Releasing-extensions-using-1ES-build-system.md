@@ -1,10 +1,11 @@
-After you've merged your RP to master, navigate to this pipeline: [Release Management - Extension Publish](https://dev.azure.com/mseng/AzureDevOps/_build?definitionId=21050). 
+After you have merged your PR to master, navigate to this pipeline: [Release Management - Extension Publish](https://dev.azure.com/mseng/AzureDevOps/_build?definitionId=21050). 
 
 1. Select the extension you want to publish from the dropdown.
-2. Check `Publish Extension to Marketplace`
-3. Run the pipeline
+2. Run the pipeline
 
-<img width="537" height="618" alt="image" src="https://github.com/user-attachments/assets/079dce95-75ec-4db1-b8c7-2ae15e288e22" />
+<img width="459" height="478" alt="image" src="https://github.com/user-attachments/assets/b5b8df60-c9dd-4973-b861-423fb20dd3f8" />
+
+There is initiative to extend the release pipeline with automated tests for each extension in order to verify a new version of an extension before publishing it to Marketplace. At the moment, not all extensions are covered by CI tests, and you should use **Skip CI testing** option only if the extension you want to publish is not covered with CI tests.
 
 ## More information
 
