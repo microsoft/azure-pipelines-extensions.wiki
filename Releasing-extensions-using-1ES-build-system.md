@@ -3,9 +3,11 @@ After you have merged your PR to master, navigate to this pipeline: [Release Man
 1. Select the extension you want to publish from the dropdown.
 2. Run the pipeline
 
-<img width="459" height="478" alt="image" src="https://github.com/user-attachments/assets/b5b8df60-c9dd-4973-b861-423fb20dd3f8" />
+<img width="468" height="483" alt="image" src="https://github.com/user-attachments/assets/86876a83-dd21-4809-afab-1a5eaffac373" />
 
-There is initiative to extend the release pipeline with automated tests for each extension in order to verify a new version of an extension before publishing it to Marketplace. At the moment, not all extensions are covered by CI tests, and you should use **Skip CI testing** option only if the extension you want to publish is not covered with CI tests.
+Since validation of introduced changes is done in two steps:
+1. [PR check release pipeline](https://mseng.visualstudio.com/AzureDevOps/_build?definitionId=22302&_a=summary) is checking modified files in PR and uploading test/private version of extension to Marketplace, which is based on PR changes. After that, we run CI tests to check whether introduced changes are valid and don't introduce any regression
+2. Once PR is merged and we want to publish public version of extension we need to run this pipeline (aka [PROD release pipeline](https://mseng.visualstudio.com/AzureDevOps/_build?definitionId=21050)). However, test/private extension is already published from step 1 and we can skip that. Actually, even if we try such action will fail. Therefore, you should select **'Skip test extension publishing'** option while running the pipeline.
 
 ## More information
 
